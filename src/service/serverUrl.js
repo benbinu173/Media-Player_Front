@@ -1,1 +1,1 @@
-export const serverURL = "http://localhost:4000";	
+export const serverURL = "https://media-player-backend-3my2.onrender.com";	
